@@ -1,38 +1,38 @@
 {
  "feed": "Wiki Leaks incremental dossier feed",
  "generated": "2026-12-19",
- "total_bizarre": 1200141,
+ "total_bizarre": 1202141,
  "feed_chunks": [
   {
    "file": "feed-0001.json",
    "count": 250,
    "id_range": [
-    "JAH-LEAK-B1200140",
-    "JAH-LEAK-B1199891"
+    "JAH-LEAK-B1202140",
+    "JAH-LEAK-B1201891"
    ]
   },
   {
    "file": "feed-0002.json",
    "count": 250,
    "id_range": [
-    "JAH-LEAK-B1199890",
-    "JAH-LEAK-B1199641"
+    "JAH-LEAK-B1201890",
+    "JAH-LEAK-B1201641"
    ]
   },
   {
    "file": "feed-0003.json",
    "count": 250,
    "id_range": [
-    "JAH-LEAK-B1199640",
-    "JAH-LEAK-B1199391"
+    "JAH-LEAK-B1201640",
+    "JAH-LEAK-B1201391"
    ]
   },
   {
    "file": "feed-0004.json",
    "count": 250,
    "id_range": [
-    "JAH-LEAK-B1199390",
-    "JAH-LEAK-B1199141"
+    "JAH-LEAK-B1201390",
+    "JAH-LEAK-B1201141"
    ]
   }
  ],
